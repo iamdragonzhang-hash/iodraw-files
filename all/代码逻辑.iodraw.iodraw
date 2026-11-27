@@ -1582,7 +1582,7 @@
     </mxGraphModel>
   </diagram>
   <diagram id="RGh--3KmCgCL8cd8mOV-" name="CDC_UAC">
-    <mxGraphModel dx="988" dy="421" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="683" dy="421" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -1606,7 +1606,7 @@
         <mxCell id="JZaJdNUfaL4UiEqEEsSx-10" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="JZaJdNUfaL4UiEqEEsSx-3" target="JZaJdNUfaL4UiEqEEsSx-9">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="JZaJdNUfaL4UiEqEEsSx-11" value="没数据时" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="JZaJdNUfaL4UiEqEEsSx-10">
+        <mxCell id="JZaJdNUfaL4UiEqEEsSx-11" value="没授权时" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="JZaJdNUfaL4UiEqEEsSx-10">
           <mxGeometry x="0.169" y="1" relative="1" as="geometry">
             <mxPoint as="offset" />
           </mxGeometry>
