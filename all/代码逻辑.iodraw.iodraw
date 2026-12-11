@@ -1202,18 +1202,24 @@
     </mxGraphModel>
   </diagram>
   <diagram id="SZUwkOB_Q4kvNgLhKPNW" name="258x时钟检测框架逻辑">
-    <mxGraphModel dx="1430" dy="1779" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="2257" dy="1779" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
+        <mxCell id="QiFyxMWEYWWnXMmTfszF-7" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="QiFyxMWEYWWnXMmTfszF-1" target="QiFyxMWEYWWnXMmTfszF-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="QiFyxMWEYWWnXMmTfszF-1" value="&lt;div style=&quot;color: #cdd6f4;background-color: #1c1d2a;font-family: Consolas, &#39;Courier New&#39;, monospace;font-weight: normal;font-size: 20px;line-height: 27px;white-space: pre;&quot;&gt;&lt;div&gt;&lt;span style=&quot;color: #dcdcaa;&quot;&gt;srd_clock_monitor_init&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;" style="text;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="30" y="-530" width="280" height="50" as="geometry" />
+          <mxGeometry x="20" y="-520" width="280" height="50" as="geometry" />
         </mxCell>
         <mxCell id="QiFyxMWEYWWnXMmTfszF-3" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="QiFyxMWEYWWnXMmTfszF-2" target="QiFyxMWEYWWnXMmTfszF-1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="QiFyxMWEYWWnXMmTfszF-2" value="&lt;div style=&quot;color: #cdd6f4;background-color: #1c1d2a;font-family: Consolas, &#39;Courier New&#39;, monospace;font-weight: normal;font-size: 20px;line-height: 27px;white-space: pre;&quot;&gt;&lt;div&gt;&lt;span style=&quot;color: #dcdcaa;&quot;&gt;audio_work_init&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;" style="text;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="60" y="-650" width="200" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="QiFyxMWEYWWnXMmTfszF-6" value="&lt;div style=&quot;color: rgb(205, 214, 244); background-color: rgb(28, 29, 42); font-family: Consolas, &amp;quot;Courier New&amp;quot;, monospace; font-size: 20px; line-height: 27px; white-space: pre;&quot;&gt;&lt;span style=&quot;color: #dcdcaa;&quot;&gt;clock_monitor_start&lt;br/&gt;&lt;/span&gt;&lt;div style=&quot;line-height: 27px;&quot;&gt;&lt;span style=&quot;color: #6a9955;&quot;&gt;启动定时器与检测任务(Timer0 为硬依赖, 失败直接返回)&lt;/span&gt;&lt;/div&gt;&lt;span style=&quot;color: #dcdcaa;&quot;&gt;&lt;br/&gt;&lt;/span&gt;&lt;/div&gt;" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="100" y="-395" width="120" height="60" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
