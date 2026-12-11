@@ -1265,9 +1265,14 @@
         <mxCell id="QiFyxMWEYWWnXMmTfszF-14" value="&lt;div style=&quot;color: rgb(205, 214, 244); background-color: rgb(28, 29, 42); font-family: Consolas, &amp;quot;Courier New&amp;quot;, monospace; font-size: 20px; line-height: 27px; white-space: pre;&quot;&gt;&lt;span style=&quot;color: #dcdcaa;&quot;&gt;clock_debounce_cnt_reset&lt;/span&gt;&lt;/div&gt;" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="594" y="-133.97" width="120" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="QiFyxMWEYWWnXMmTfszF-25" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" edge="1" parent="1" source="QiFyxMWEYWWnXMmTfszF-17">
+        <mxCell id="QiFyxMWEYWWnXMmTfszF-25" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" edge="1" parent="1" source="QiFyxMWEYWWnXMmTfszF-17" target="QiFyxMWEYWWnXMmTfszF-22">
           <mxGeometry relative="1" as="geometry">
-            <mxPoint x="280" y="129.99999999999977" as="targetPoint" />
+            <mxPoint x="310" y="130" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QiFyxMWEYWWnXMmTfszF-26" value="give信号量" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="QiFyxMWEYWWnXMmTfszF-25">
+          <mxGeometry x="-0.1879" y="2" relative="1" as="geometry">
+            <mxPoint as="offset" />
           </mxGeometry>
         </mxCell>
         <mxCell id="QiFyxMWEYWWnXMmTfszF-17" value="&lt;div style=&quot;color: rgb(205, 214, 244); background-color: rgb(28, 29, 42); font-family: Consolas, &amp;quot;Courier New&amp;quot;, monospace; font-size: 20px; line-height: 27px; white-space: pre;&quot;&gt;&lt;span style=&quot;color: #dcdcaa;&quot;&gt;timer_start&lt;/span&gt;&lt;/div&gt;" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
